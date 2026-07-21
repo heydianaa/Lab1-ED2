@@ -27,9 +27,9 @@ bool modo = false;
 
 // Declaraciones de funciones
 void mostrarNumero(uint8_t numero);
-void revisarIncremento();
-void revisarDecremento();
-void revisarModo();
+void inc();
+void dec();
+void rmodo();
 
 void setup() {
 
